@@ -28,7 +28,7 @@ export type Customer = {
 }
 
 export const USE_BACKEND = import.meta.env.VITE_USE_BACKEND === "true"
-const FORMSPREE_ID: string = "xbgoeyjo"
+const FORMSPREE_ID: string = "mdezbnrw"
 // BASE_URL keeps fetches working when the site is hosted under a sub-path (e.g. GitHub Pages /repo/)
 const BASE = import.meta.env.BASE_URL
 
